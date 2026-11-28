@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Local data & generated FAISS indexes
+data/index_store/
+data/uploads/*.pdf
+!data/uploads/sample.pdf
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
